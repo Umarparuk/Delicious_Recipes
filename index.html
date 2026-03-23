@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Recipes | Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html">
+        <img src="IMG/logo.jpg" alt="Delicious Recipes logo">
+        <span class="site-title">Delicious Recipes</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="site-nav__link" href="about.html">About</a></li>
+          <li><a class="site-nav__link" href="index.html#recipes">Recipes</a></li>
+          <li><a class="site-nav__link" href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <main class="page-main">
+    
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__content">
+        <h1 id="hero-title" class="hero__title">Find your next favorite recipe</h1>
+        <p class="hero__subtitle">Browse curated recipes, save favorites, and cook with confidence.</p>
+
+        <form class="search-form" role="search" method="get" aria-label="Search recipes">
+          <label class="visually-hidden" for="search">Search recipes</label>
+          <input id="search"  type="search" placeholder="Search recipes...">
+          <button type="submit" class="button button--primary">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="recipes" class="recipes">
+      <div class="container">
+        <header class="section-header">
+          <h2>Popular Recipes</h2>
+          <p class="section-subtitle">Select a recipe card to view full ingredients and instructions.</p>
+        </header>
+        <div class="filter-static">
+          <div class="filter-content">
+            <p style="margin-left: -30px; font-weight: bold;">Category:</p>
+            <span class="filter-label">Show All</span>
+            <span class="filter-label">Chicken</span>
+            <span class="filter-label">Mutton</span>
+            <span class="filter-label">Vegetarian</span>
+            <span class="filter-label">Fish</span>
+            <span class="filter-label">Bread</span>
+            <span class="filter-label">Rice</span>
+            <span class="filter-label">Egg</span>
+            <span class="filter-label">Favorites</span>
+          </div>
+        </div>
+
+        <div class="recipes-grid">
+          <article class="recipe-card" data-category="chicken">
+            <a class="recipe-card__link" href="chicken-biryani.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/chicken biriyani.jpg" alt="Chicken Biryani">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Chicken Biryani</h3>
+                <p class="recipe-card__description">A flavorful and aromatic rice dish with tender chicken.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="mutton">
+            <a class="recipe-card__link" href="mutton-biryani.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/mutton.jpg" alt="Mutton Biryani">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Mutton Biryani</h3>
+                <p class="recipe-card__description">Rich and spicy biriyani made with succulent mutton.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="veg">
+            <a class="recipe-card__link" href="veg-noodles.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/nood.jpg" alt="Veg Noodles">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Veg Noodles</h3>
+                <p class="recipe-card__description">Delicious vegetable noodles stir-fried to perfection.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="bread">
+            <a class="recipe-card__link" href="parotta.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/parotta (3).jpg" alt="Parotta">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Parotta</h3>
+                <p class="recipe-card__description">Flaky and crispy South Indian flatbread.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="chicken">
+            <a class="recipe-card__link" href="chic curry.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/chi curry.jpg" alt="Chicken Curry">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Chicken Curry</h3>
+                <p class="recipe-card__description">Spicy and tangy curry with tender chicken pieces.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="fish">
+            <a class="recipe-card__link" href="fish.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/fish.jpg" alt="Fish Curry">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Fish Curry</h3>
+                <p class="recipe-card__description">Traditional fish curry with coconut and spices.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="rice">
+            <a class="recipe-card__link" href="ichura.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/ichu.jpg" alt="Ichiraku Ramen">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Ichiraku Ramen</h3>
+                <p class="recipe-card__description">Authentic Japanese ramen with rich broth.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="chicken">
+            <a class="recipe-card__link" href="Chicken 65.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/65.jpg" alt="Chicken 65">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Chicken 65</h3>
+                <p class="recipe-card__description">Crispy and spicy fried chicken bites.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="egg">
+            <a class="recipe-card__link" href="sample.html">
+              <div class="recipe-card__media" aria-hidden="true">
+                <img src="IMG/sample.jpg" alt="Simple Omelette">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Simple Omelette</h3>
+                <p class="recipe-card__description">Quick and easy omelette for breakfast.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="veg">
+            <a class="recipe-card__link" href="paneer-tikka.html">
+              <div class="recipe-card__media">
+                <img src="IMG/paneer-tikka-in-oven-1024x1536.jpg" alt="Paneer Tikka">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Paneer Tikka</h3>
+                <p class="recipe-card__description">Grilled paneer with spicy marinade.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="veg">
+            <a class="recipe-card__link" href="chole-bhature.html">
+              <div class="recipe-card__media">
+                <img src="IMG/MR-Chole-Bhature-1.jpg" alt="Chole Bhature">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Chole Bhature</h3>
+                <p class="recipe-card__description">Spicy chickpea curry with fluffy bhature.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="recipe-card" data-category="bread">
+            <a class="recipe-card__link" href="samosa.html">
+              <div class="recipe-card__media">
+                <img src="IMG/Samosa.jpg" alt="Samosa">
+              </div>
+              <div class="recipe-card__content">
+                <h3 class="recipe-card__title">Samosa</h3>
+                <p class="recipe-card__description">Crispy snack filled with spicy potatoes.</p>
+                <span class="button button--secondary">View Recipe</span>
+              </div>
+            </a>
+          </article>
+        </div>
+
+        <nav class="pagination" aria-label="Recipe pages">
+          <a class="pagination__link pagination__link--current" href="index.html">1</a>
+          <a class="pagination__link" href="page2.html">2</a>
+          <a class="pagination__link" href="page3.html">3</a>
+          <a class="pagination__link" href="page4.html">4</a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Delicious Recipes</p>
+      <p >📞 +91 1202 1202 1202 | 📧 <a href="mailto:DeliciousRecipes@gmail.com">DeliciousRecipes@gmail.com</a></p>
+      <p >🏠 1st &amp; 2nd Floor, 6th Ave, S Block, Anna Nagar, Chennai, Tamil Nadu 600040</p>
+    </div>
+  </footer>
+</body>
+</html>
+
